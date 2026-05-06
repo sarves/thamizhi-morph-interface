@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ThamizhiMorph-all</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Compound-Aware Tamil NLP Toolkit</p>
+        <h1>ThamizhiMorph-all</h1>
+      </div>
+      <nav>
+        <a href="/">Application</a>
+        <a href="/possible-analyses">Possible Analyses</a>
+        <a href="/documentation">Documentation</a>
+        <a href="/docs">API</a>
+      </nav>
+    </header>
+
+    <main class="app-shell">
+      <section class="panel input-panel">
+        <div class="panel-title">
+          <h2>Input</h2>
+          <select id="inputMode" aria-label="Input mode">
+            <option value="auto">Auto detect</option>
+            <option value="tamil">Tamil script</option>
+            <option value="roman">Romanised</option>
+          </select>
+        </div>
+        <textarea id="sourceText" spellcheck="false" placeholder="Type Tamil or romanised text here">செய்தேன் நடந்தேன்</textarea>
+        <div class="actions">
+          <button id="analyzeButton" type="button">Analyze</button>
+          <button id="clearButton" type="button" class="secondary">Clear</button>
+        </div>
+      </section>
+
+      <section class="results-section">
+        <div class="panel-title">
+          <h2>Analysis Table</h2>
+          <span id="statusText" class="status">Ready</span>
+        </div>
+        <div id="messageBox" class="message-box" hidden></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Token</th>
+                <th>Segment</th>
+                <th>Lemma Tamil</th>
+                <th>Lemma Roman</th>
+                <th>Lemma Translation</th>
+                <th>FST Analysis</th>
+                <th>UD Features</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="resultsBody">
+              <tr>
+                <td colspan="8" class="empty">Run an analysis to see results.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="contact-band">
+        <h2>Project Team</h2>
+        <p><strong>Main contact:</strong> Dr. Kengatharaiyer Sarveswaran, University of Jaffna. <a href="mailto:sarves@univ.jfn.ac.lk">sarves@univ.jfn.ac.lk</a> (2018-)</p>
+        <p>Francesca Hoffmeier, University of Konstanz. <a href="mailto:francesca.hoffmeier@uni-konstanz.de">francesca.hoffmeier@uni-konstanz.de</a> (2025-)</p>
+        <p>Sumirtha Karunakaran, University of Jaffna (2025)</p>
+      </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
